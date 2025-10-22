@@ -66,7 +66,7 @@ Breast-Cancer-Detection/
 │
 ├── a/                            # Helper or supporting scripts (if any)
 │
-├── 28april.h5                    # Trained CNN model (saved weights)
+├── 350230finalmodel91               # Trained CNN model (saved weights)
 │
 ├── gufinalhas.py                 # Main model training script
 ├── mainhas.py                    # CNN training & evaluation logic
